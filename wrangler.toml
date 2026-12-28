@@ -7,7 +7,7 @@ compatibility_flags = ["nodejs_compat"]
 [[d1_databases]]
 binding = "IOT_DB"
 database_name = "nahan-db"
-database_id = "YOUR_D1_DATABASE_ID_HERE"
+database_id = "9928774a-8f95-49c0-9f65-48e17d47a31c"
 
 # Optional environment variables
 [vars]
