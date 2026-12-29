@@ -262,7 +262,7 @@ async function serveMaintenancePage(request, url) {
         return new Response("Not Found", { status: 404 });
     }
 }
-
+console.log("NAHAN WORKER MODULE LOADED");
 export default {
     async fetch(request, env, ctx) {
         try {
