@@ -552,8 +552,9 @@ export default {
 
             return new Response(null, { status: 404 });
         } catch (err) {
-            return new Response(null, { status: 404 });
-        } finally {
+    console.error("WORKER ERROR:", err?.stack || err);
+    return new Response("Internal Server Error", { status: 500 });
+} finally {
             state.INFLIGHT_HTTP = Math.max(0, state.INFLIGHT_HTTP - 1);
         }
     },
