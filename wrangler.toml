@@ -15,3 +15,7 @@ database_id = "9928774a-8f95-49c0-9f65-48e17d47a31c"
 # SUBSCRIPTION_URL = "https://raw.githubusercontent.com/itsyebekhe/nahan/main/subscription.html"
 [observability]
 enabled = true
+[observability.logs]
+enabled = true
+invocation_logs = true
+head_sampling_rate = 1.0
